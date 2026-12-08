@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<Library Version="4.0.0" SubType="IEC" xmlns="http://br-automation.co.at/AS/Library">
+  <Files>
+    <File Description="Exported functions and function blocks">BrdkSafety.fun</File>
+    <File Description="Exported data types">BrdkSafety.typ</File>
+    <File Description="Exported constants">BrdkSafety.var</File>
+    <File Description="Function block for Safety+ SafeDomain actions such as transfer, confirmation and reading status">BrdkSafety.st</File>
+    <File>README.md</File>
+    <File>CHANGELOG.md</File>
+  </Files>
+  <Dependencies>
+    <Dependency ObjectName="standard" FromVersion="4.60.0" />
+    <Dependency ObjectName="runtime" FromVersion="4.60.0" />
+    <Dependency ObjectName="astime" FromVersion="4.60.0" />
+    <Dependency ObjectName="AsIecCon" FromVersion="4.60.0" />
+    <Dependency ObjectName="AsBrStr" FromVersion="4.60.0" />
+    <Dependency ObjectName="AsIODiag" FromVersion="4.60.0" />
+    <Dependency ObjectName="SpServer" FromVersion="6.8.0" />
+  </Dependencies>
+</Library>

@@ -1,0 +1,9 @@
+VAR CONSTANT
+	BRDKSAFETY_LIST_MAX_IDX : USINT := 9; (*Last index of the SpServer SafeNode and file lists (10 entries per page)*)
+	BRDKSAFETY_MIN_MONITOR_TIME : TIME := T#2s; (*Minimum Setup.MonitorStatusTimeout*)
+	BRDKSAFETY_STATUS_SETTLE_TIME : TIME := T#60s; (*Max. time waiting for SafeDomain/SafeNode status to settle after a transfer or ConfirmErrorFail*)
+	BRDKSAFETY_ERRORFAIL_SETTLE_TIME : TIME := T#10s; (*Time after ConfirmErrorFail a SafeNode still in SN:ErrorFail is considered failed again*)
+	BRDKSAFETY_ERR_STATUS_TIMEOUT : DINT := -200103; (*Status.LastError: timeout waiting for status to settle after transfer*)
+	BRDKSAFETY_ERR_NO_USERNAME : DINT := -1073551597; (*Status.LastError (SpServer): no username with command*)
+	BRDKSAFETY_ERR_SETUP_ENABLED : DINT := -1073551322; (*Status.LastError (SpServer): safe operational state not possible while setup mode is enabled*)
+END_VAR
