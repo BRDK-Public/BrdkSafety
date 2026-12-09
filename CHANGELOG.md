@@ -12,7 +12,7 @@ and `BrdkSafety` adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 ### Security
 
-## [3.0.0] - 2026-12-08
+## [3.0.0] - 2026-12-09
 ### Added
 - Compatible with Safety+
 ### Deprecated
